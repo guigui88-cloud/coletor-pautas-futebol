@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T15:16:28.391744+00:00",
-  "count": 373,
+  "updated_at": "2026-12-18T15:11:48.081704+00:00",
+  "count": 416,
   "entries": [
     {
       "date": "2026-12-10T18:33:02.378537+00:00",
@@ -2608,6 +2608,307 @@
     },
     {
       "date": "2026-12-17T15:16:28.391724+00:00",
+      "block": "hot_numbers",
+      "url": "",
+      "title": "**Arsenal** está **invicto há 10 jogos** na Premier League (6V, 4E — último: 13/12: Arsenal 4x1 AFC Bournemouth (Casa) —",
+      "fingerprint": "streak unbeaten arsenal premier league 10"
+    },
+    {
+      "date": "2026-12-18T15:11:48.081439+00:00",
+      "block": "curious_stories",
+      "url": "https://news.google.com/rss/articles/cbmi7afbvv95cuxotmxnetvjtdffdfuxb2wzvc1hrjd5twxfv3znejm3n3bgwwhozgxwwnrhykxhrk1wakfjmdfqa2f6tmxfdwthswmtr2vjbgxivjfzalzdec1uuknac1zobhjvrefuzxh6zxh3ml9rd1byyxfjnmjoqvpht0ppee5xelb5uhiwshztdgvkt3h0yu4tos1zadlvnzhnavbkbtjxndb3ejbfltvfxy1vaudnc0zymdbyb0dguentnfpvsxvtnghgswdkmjm5zedxvjvqwunwvdzkvhbsddd5d1y0ufg0rux0sgjxaeqytnib-wfbvv95cuxqxzforlhnv2jkrmt5czfzujl5u2vos1jprvzstk1gculkbhc4smdvqzjqdvexevu3q2v1x0fqtjzic2vusk9xr1ptdufidevhynrbt0jabvdkb0vbotfxymu2um5wlvp1wmu2sl9rsxdtyzhaluety3zuyvnktkszzjlkevv1u3vls0joskpnukxvv2fhskvldutisfdicgo2wwhsdkvtdezirnlosxlrwuj6rejhmwrts0tunxj2ouxca0lmotvdse1kxzrpu2tkqwfvnjm1exlxs2znckv3re9yq0fqmhjnm1zzmgqxb3zxuehbc0s3q0vivq?oc=5",
+      "title": "De namoro com Vini Jr. a posto de rainha de bateria: relembre 10 momentos do ano de Virgínia Fonseca",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081451+00:00",
+      "block": "curious_stories",
+      "url": "https://news.google.com/rss/articles/cbmivwfbvv95cuxpbkjnbxe1vm05zmtccxzhd05kt1fvek1amerjt29fdk83cgttew5frnnfuvlkevziuxkxekdsawfmr3rbeldytuxknmzsanrcwudvdmk4wdfudlc3zhhwb3fiyxvpnte4zkhisknwa2vfnzdxvjkxze1hludlbxbiv2lrekvfsf9pwejjtv9swvfsq1bfwxg0s1zvvni4rnz2wvlrqxzvbhdxuvp2n1pzoentmmvbmknqyuh5d2jwwq?oc=5",
+      "title": "Diego Caito, lateral do Grêmio, revela bastidores da luta contra o rebaixamento",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081454+00:00",
+      "block": "curious_stories",
+      "url": "https://ge.globo.com/mt/futebol/times/cuiaba/noticia/2026/12/17/lorenzo-do-cuiaba-e-convocado-para-o-sul-americano-sub-20-e-se-emociona-veja-video.ghtml",
+      "title": "Lorenzo, do Cuiabá, é convocado para o Sul-Americano Sub-20 e se emociona; veja vídeo",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081457+00:00",
+      "block": "curious_stories",
+      "url": "https://ge.globo.com/sp/campinas-e-regiao/futebol/noticia/2026/12/17/jorge-iggor-transforma-revelacao-de-bebe-em-narracao-e-emociona-pai-sao-paulino.ghtml",
+      "title": "Jorge Iggor transforma revelação de bebê em narração e emociona pai são-paulino",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081459+00:00",
+      "block": "curious_stories",
+      "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/17/flamengo-anuncia-que-fara-filme-de-ficcao-dirigido-por-jose-padilha-sobre-historia-do-mascote-urubu.ghtml",
+      "title": "Flamengo anuncia que fará filme de ficção, dirigido por José Padilha, sobre história do mascote urubu",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081461+00:00",
+      "block": "curious_stories",
+      "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/18/dos-cortes-no-elenco-aos-titulos-os-bastidores-da-reconstrucao-da-base-do-corinthians.ghtml",
+      "title": "Dos cortes no elenco aos títulos: os bastidores da reconstrução da base do Corinthians",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081468+00:00",
+      "block": "butterfly_stories",
+      "url": "https://news.google.com/rss/articles/cbmi2wfbvv95cuxozmlxodjumfrrtkjfeuddvl9dy2vmylhzylrqd2p0tkr4zmdszlbtagjsdc14cufkexy5tmlruthjrte1cxa1wkxjdnrmclzlaemwq1vgdwv5qlzvak9zztbync1evdittwf2mg03ny1hmwg4reh4nf9hovrksgjfsi1zrxbqu0o5lxm3qxpfedndze5cmuqwzlnlx05kmxjqvxr1avdidknnbxjwamy4mduwytdhyvvoy1vtzhdkt1jhatmwv0ftsvl3q2x0c2dftvrorhmzafq3qve?oc=5",
+      "title": "Ex-empresário de Maradona revela que argentino quase jogou na Portuguesa",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081471+00:00",
+      "block": "butterfly_stories",
+      "url": "https://news.google.com/rss/articles/cbmi0gfbvv95cuxnuxfzntnju0flwuzgsmzeowxlbe94we5hy1zvrfjxsevsbhvgtwixv2tfc1fzsunzr29vvm1hvdvqctvrc1nsumrgctzkrgs5wdhowkk3sxbjvkr0nkdgdgxrbjq5wff5b1plrjlzrkjuqnnptzrolupsbmhwakd2owvkvktimut3uxfxrvvzeu5eclzhelhitgtyvxq1q1b6wxzjz1utqxnzrkdzq2pilxj3nmzstthkexjpsmhxa0tltkzcswcta0pubvrbetbxsle?oc=5",
+      "title": "Fred quase assinou com o Tottenham antes de ir para o Fluminense",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081474+00:00",
+      "block": "butterfly_stories",
+      "url": "https://news.google.com/rss/articles/cbmi-wfbvv95cuxncznvv1vzyxnpzgw4udbyvkpnbthvtvpzbmlodgdxww9tnji0su1xafzqvnr2mg9ceuhxwvyym3dlntdlvvmwsklyb3p0nxrqszvxr1nituhudfzqr2v1a0d0zmfymnpuv3rtt2zhmy0zuzy5lwttbee1qky5dhfrlxdqvwhamw1uwhhwoxdnvfbvs1fkbm53zkpkbfvxt0zvakrmzm9kwdb4udnzzdc2rm9rt2i4ql9cwvh2luwtnuxla09vovzultbfcmzyakp3z0zfmu1jxzfwuwpjudfdzefnyuxucmt2t18xs2otdectsjjoctd3efbtz9ib-gfbvv95cuxpql83nkpmelphr0jstethu1vyneprq2fqelzjuk5kzvfslvvqtxg5anhddi1qwnp3tmvpawjkrkljeuhxwwm4mdhaednit0fmcuk5rzgzbgott01qshpbaemxs3lrmgpezjdpylh4uxl2ogxwwwk4nlhrdtaznhq3re9ym1lpa3dtbhnzr2nqcnp2lw9qnghzshrxdec0tetpeu90d3bzvzzjtvu4zhztnddea1vsck9vctfczhbpc3bob21gtwhtuk1nweo0tdmxbmlavg05vfoxzfk4axjya0dnvde1bhmynfdcynr0azruvu9wu25totjb?oc=5",
+      "title": "Acerto com Cruyff e sonho de criança: Zidane quase jogou no Barcelona",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081477+00:00",
+      "block": "butterfly_stories",
+      "url": "https://news.google.com/rss/articles/cbmi1gfbvv95cuxqrgjwyxjgdmf6q2v4z0h0mjzvd3zvotrmrersvtu4u3rndkwtr3nlutdszlezbmvpsum2tug4cnc1ethaedjwv0p4bjrnofl2skj5mthkrgqtwmnnrnu3zurhqkdtzur6qnlnahlfnjbznvzbvzd1nfv2c0fjczlmzflvajfttfpntxhsatvhwljzz1jlrfi2ltzjdjnsovb2s2vkaxnlsuiwdfhbnm1ymwhqcjbkafvengtma25abu04qmm3owjvr2jfvlzqa2w2sfnlrlnb?oc=5",
+      "title": "Neto no Flamengo? Ídolo do Corinthians diz que quase jogou pelo Rubro-Negro",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081479+00:00",
+      "block": "butterfly_stories",
+      "url": "https://news.google.com/rss/articles/cbmi4wfbvv95cuxnd0dqrs10r09fm3c2q2luwud0akqxq2xzztviugzqaecwawl0zg1pavk2certy2xwwtjtqzy3dfdnx2ljnereswy5ehdfx19zzvn3ufzleerpc01zruffeki4d0kzdg1gdwzhejq0sdrvqw9xqzlkdwzttty0vlrdmep6mvywlwpxuvftyw1knwjrwkwyluuzzc1nddrssfdycnbuyknumkfuajeyvlpwsmpzc2nfu1vyogxod0njcfrovnm0bju5lwt5rffoumlsbjrjcxlun2zlcedwykfevu9ddw?oc=5",
+      "title": "Guardiola revela que quase jogou na Premier League, mas recusou 'porque não era suficientemente bom'",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081520+00:00",
+      "block": "butterfly_stories",
+      "url": "https://news.google.com/rss/articles/cbmitgfbvv95cuxnx0jubfrnz0xfsnrszc1jstbpwlzwzw12n2lazdzzavrqa3bor2hpuwjjrhl6ulbkou5ucmfnwfa4vdc3ztz0rdjpyklkq1btvmfty1nfsnppx0dlevpmnepczzc4betfafdyqk1nrthammlvag1tqvvnuzc5rui0mlaxru1vvknlckpnewlpetdqau1vzknhvfhxykrbyk9lefz6ttdbmdh4azhsmeq0ndh3wuzhuq?oc=5",
+      "title": "Serginho, ídolo do Milan, revela que quase assinou com a Juventus",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081526+00:00",
+      "block": "player_stories",
+      "url": "https://news.google.com/rss/articles/cbmi2afbvv95cuxpz3piou1fqw9oczzktvbga2lju2f4yug1ngx3vdj5chbsy3l3yxrwetjwm3boww5fnkpybwxcwf9xc1bdcxptadlzverfyvoxemewvmhjmw9pm3zhcgxzqs0wzfnrdw5ydvvuoxh2t2puzvrhywg5vu1ovzhdb2uztgvqazg2qwz1r0r6vzj0lvkyuvd6nuzxq0ftumpwbgkxs2tsq3nxtwzstljvvw5ln2hdzlfnbkkzqwrqmxjazu5vblvpr09ja2prwhbccnhxu0jtdxf5wdk?oc=5",
+      "title": "Nenhuma brasileira e só quatro fora da Copa do Mundo: o ranking das 50 melhores jogadoras do mundo em 2026",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081530+00:00",
+      "block": "player_stories",
+      "url": "https://news.google.com/rss/articles/cbmi2wfbvv95cuxquelldmzpctg5rdzwmznntg5ry1bhsm56x3p6qxnjskp0azr1s2r0vu1vdfzztnp0mnzqcxfxn0vpuzlmvgrdnwjsqwvqb1lft2yyr2swbmpbv3zkwhzlqlrlovutzxrezfb4nfpkahpebzcwwi1izvvyunbmznpay2vkofzcv25vb1dwqnfbvgwtt2rsa2jrtejlzlrmn2tet1nkdvlpzjbpsghnsw52c2uymu4zogvhofa4qlywvzywdvjglvrym1lla05od0zfcflfb3nqdmmwdgm?oc=5",
+      "title": "Palmeiras: Rony até passou fome. Hoje pode ser o craque da Libertadores",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081535+00:00",
+      "block": "player_stories",
+      "url": "https://news.google.com/rss/articles/cbmi8wfbvv95cuxov2hxatrhnldntmdsu29lnunmuevoejhmoc13ylbmdgztuhhvy0drudbxatrymgzsvmrqn3pyogljmfrpamtrcxqwa1p4v05xdvplznzlvhhmttrhs0itmvbslxzuqwvrnjqxeg4tcuowcmtdngpadzhxm085sdiynldldhbtos00ntviz2zszdc5tehicmhortjoejqxwtc3edbobkh4m0txdvqwov9cclzhofhnq2xfnf9ryxnhnzuzd2lnchu1vjnxdvfmbephnc1yrhdltgitdxrmvvbeqlb4qw9rburrmmvequt2muo2q0xsayicqvvfexfmt1fstwjisfvnny1mnhrjmlnlcmtqckxuvvbmsgltzupgn25owvjjbeixutzgukljvvrmt2v3bvzosgg1qxfoavdjmnflzc1hukvzlu9ab1rzqk51qnbbaf9lswp4mhzcnkxmedu4axgwampevgribwvatm1rogdwbmtoazbomwdzumttdmv4n3nryum1uhrxev9fvkvkdwxdqlnwahvyzmi4mxfnmfjjuk90exntceutynlmykfgshdna2fnlvk2wxfrsmzwmhuynel2nktmy3uyamg2c1viznbsqjjbv25bcvdzvvljtnholut2oxlcv3rtdffnnddyuk5n?oc=5",
+      "title": "Injúria racial e drama familiar: a história de superação de Carlos Miguel, o maior goleiro do Brasil",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081540+00:00",
+      "block": "player_stories",
+      "url": "https://news.google.com/rss/articles/cbmiyafbvv95cuxqsdrfr3rrzgxnedhblvd0zzetn0lqunfrvfzhelluteljou9omw03wur5czfpuk1jc0lhzgw3szvfotjsnw9oqunsbmjzn0hezxo3tgtucfbxunvvzxvkb2rpowxzmmzxehdfdhloeml4rvb3afi5mgzonfnpzmnxd1rzr2ndmhdjv2x6wuw1nf9ob240mvlsahfxodbrqwnkcur4nuhsd3f0dnfrbgpistz4v1axwth3a0nnoxrxq2rmsjvxc0rsbq?oc=5",
+      "title": "Quem doou o coração para Faustão? Jogador de futebol amador sofreu AVC",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081543+00:00",
+      "block": "player_stories",
+      "url": "https://news.google.com/rss/articles/cbmi-wfbvv95cuxou09ar2hvmnuts3h3vlnqu0tpt1awxzr4qtjrv1etz3ndc0raserfoxdsbtvhcg5uwwvnb3rgclbhqldim3gyrjnwcmtfcf9feujunujwnf9qrlntvnnorzzsstjiywhpxzb5zjjvrnv2rgpzdv84x2qwwtfwavdunwn2m18tvw5ivm4wmktru21vmfhwneqws2iwa3nqmuqtcxp4mtk4nmixotven2vmmnhoq3m4nxvizfhnwwvudgtjwhjdy2zqlunhsghrelhxuuvjt1plthbzmlc4du1xc0pbdktdugdnrlfdzlrkymv6sjuyogxvn0hfwdibigjbvv95cuxncngzc2dtdfh3cenfthnorgi0rerunhvclxfcekqtvwhaqus4velwq0zxbenldwvjb0xoqmp3udhhwkfyr2cyzhzkvndzvmrycuo1mnizawnqu2w1wexlyuxicmjbuv9memxdejm3bxo2uutzmfndmk1wvevduzvpueezs1m0cxj0mmxwy1jxclb5ovhqm245atdamkxozjg5vdltn1p5n1zeb2rkohvfnmfknkrxned6enffzxfjxzz6nu00thctn0fzv2z1t1yybkc5rknvamo1bmnibtv4aki1cuy5oxyyvzbvaxkxmux6enbsemd4rdlnyw55bxzqddm0nw1wvc14zw?oc=5",
+      "title": "Maior aposta do Porto, Samu tem história de superação no futebol com mãe refugiada e pai ausente",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081545+00:00",
+      "block": "player_stories",
+      "url": "https://news.google.com/rss/articles/cbmi4wfbvv95cuxqz2h0mtfubzjay0vuszddznhqumo3dlr3sw1ovddimg9bn195ywzkalffemnum3nptzczd01kek96nuluzjvqqkw3qm9mtxatmujvcwlgsefvoehat254bzvrdlvkdg5ouknkx09ec3fwalb2v013qzjmbfuxlwvuowq5v2kymdvxoelsazryuvdswk5lsmrpduthmlrtcnitdfftbjn4u3pyy2qyenr2ms1xzmfyrnntqzjrvtlfouq1a1l4nuxudwhfchi4b0lodnryri1syk9kc0tumtrid29ta9ib8gfbvv95cuxpvlg4rxdvtwzszfrpvvnoqmpoautevgjxvvhzb0q4auhry05zrmngskf3njvpcg5oww5saefayzngmk5mrnawqzhfbjizvxu5mzltbgris1nmshj2wdl1tjk5cllfdju5vjzwykkywmvmcevxofvrblj1yjjdqnfieupgvggtzmphv0wzotf1bxlhcmpicjjjtunav2s0owd2rfhqm2ngyndba2qymgjfceixu0ftofzxcum3cjhjaw5mserswkzuxznlofdjblp6zmeymgx0etjju3rquvzya1lhtutznxbjbknsuu5lsjjcdw?oc=5",
+      "title": "Com presença de jogadores do Flamengo, Diego lança filme sobre história de superação em 2019",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081548+00:00",
+      "block": "stats_news",
+      "url": "https://news.google.com/rss/articles/cbmi1wfbvv95cuxodvq3n2nor3lmtnrcvjzzrwpvou1fmgjkqtnmvu14tzfknejumwzmufm5njhbc3lxcujldtrenuxmqjdkcl90t1buv2z4tuj0z2jzruuxdjuzt0pimtfjq2yyverisfytr1q2uc1xv1rfohjvyjvreuvnmm1zn21hru5zquyxele5vgk1zg9fcdhowdlnc21qvwrea2vfc0jptgxytwp1enhsetnpu0vkd3o4mgzjr0hoy25jrujstujutfpnes1px1rsnxz2vtc1smdpnlu0cw?oc=5",
+      "title": "Vice-líder isolado: após título sobre o Mamelodi Sundowns, Marquinhos cola no recorde histórico de Lionel Messi",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081550+00:00",
+      "block": "stats_news",
+      "url": "https://news.google.com/rss/articles/cbmi0wfbvv95cuxpq0xzwlewsks4q0vvx0jyexp3aunldkdtsfc5mmftuwjtz182re5fwur0ekjvthbuztb6m0y4ctzbshbtdtryrk1pnfpodc04clv2egnswvz0d0o5zdlonzqyd250bhd5mwv4nnjrrwvvdmxra0jvztbiou9qsmv2rvplreiycut4nglpwnfuswh5nmtrulr0qjh1qzgtlvdltxjxuevpmxu1mvdfyul6uenanni0slrtbuzszv9fsxc4aunknw5quwflcww1mux5rudz?oc=5",
+      "title": "Base do Barcelona acumula 61 participações em gols e reforça protagonismo de La Masia",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081552+00:00",
+      "block": "stats_news",
+      "url": "https://news.google.com/rss/articles/cbmiywfbvv95cuxpdu5rnwpyrznszzlzbxqzudzmb3vtampssglwb2robwm0tzfhzkp3zvjoci14ckfhthfdmlzilwniadbkq3nqotjis1lydheznmris3ffumtnbui3zwpwt3bavvpyyuzvoxdqumtoywfsn2ewsldhdep5lw9hwkxwmhe1cjy4u2yywkizrktmt092u1y2chvknlpbm1nvvunqn0ljtg5pzje3alrcvmplswrqeuzqzdvhaxayrhhtvzvenjj5adnoawdraw?oc=5",
+      "title": "Veja gols em Al-Fayha x Al-Nassr: Cristiano Ronaldo chega ao gol 991 da carreira",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081554+00:00",
+      "block": "stats_news",
+      "url": "https://news.google.com/rss/articles/cbmizwfbvv95cuxpwjrvdf9nbi1pbjzhwk1fwevhzlbrsgtvadjnanvyqldhd3i3suxosg5vytlpnhqtc3a5n3josmjvymm1thaxae9lzxrsekrdnxzxq1nvcmzgwep6net4te5yytiwr0nuz1fgnlk2qnvnqultr2rwmhowtxnaeezxm0j4t09lruxvnvhjs1njtvziruo4sjn3tetzsgrrdhdvbnrludc5wxzeujnpnni3nf9lv29su3rqqknmvdhawe9zuhvtskdrvmx4uzhlbmm?oc=5",
+      "title": "Mulheres já representam 31% do público nos estádios de futebol pelo Brasil, aponta estudo",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081556+00:00",
+      "block": "stats_news",
+      "url": "https://news.google.com/rss/articles/cbmipgfbvv95cuxoy3pjcwxaofe4qwlusklfcgcyqzl6ym9qwhvhaffyn21sc0dny1zqnkf5efl5dnjloedqnetnahfkm2lrdelvyw5qd0zfv0fiyvrielpptnq1rulnnmjebuvzv3r1dte2qwnxoef3akp4twpjbufvnfd0wnfxaexkdflitgtjuhhrm21vmhhwbfhhu3hxbkxiuwhmsvy3dtvbnfdjrwpn?oc=5",
+      "title": "Com Vojvoda distante, Fortaleza monitora outros nomes no mercado",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081558+00:00",
+      "block": "stats_news",
+      "url": "https://news.google.com/rss/articles/cbmipafbvv95cuxnsmhcaetjdfhowhcws1pgr1fad1vnvll6au04zfj3mxrqrmlzq3zxrtq0mmdfdkveekhkt2z0vvfox1gya1bhc1fvmfftzdk3y0tpuupjae5godf2t3dsqvpnrm9rdlvfz2niq2dlzurlddzkn1bfy1a2zglwujdgr3q4twzynux0smxkbzb4dnrsrkuym09csxj6nnnlthqtuxjtqw?oc=5",
+      "title": "CSKA desiste de contratar Kevin Viveros, do Athletico-PR",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081560+00:00",
+      "block": "reddit_stats",
+      "url": "https://news.google.com/rss/articles/cbmifefvx3lxte9bu2xcaxnpdfvebmh2t1iyslbjv2zjzdzfawt0njrywuxqee45qwpln2hadxbyuvrantbcetbgstznu1hwutktoc1pdtdkwll2dtvhalfbv0x3zfz1t1brbzc5mzdyy2tkthrhoetumzjtmwtyymzmmdjjqmk?oc=5",
+      "title": "Man Utd’s Near-Record Decline: From the World’s Top 10 to Outside the Top 40 in 58 Days",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081562+00:00",
+      "block": "reddit_stats",
+      "url": "https://news.google.com/rss/articles/cbmiogfbvv95cuxnedzrxzk1uul6q0tqd18ysv9weufcxzhetwi2sudzc1rkdtnjrnb2cfhvmfhfawnju2gydvntrthzm09gqudqctfmc2zfx3zqzwtxawyyd0tilwndn2dqdtd2ahitsk1xwgxmqxrwlvyymfawngdnodjjdwzbnfduadfgy1zxsjzbrvytrnbpmzbvcjrtlwnycmffrvvuwffsenc?oc=5",
+      "title": "Real Hope Football Academy",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081564+00:00",
+      "block": "reddit_stats",
+      "url": "https://news.google.com/rss/articles/cbmiiafbvv95cuxpum1zbfviclq4u040rxr5ynjwc0zcemp3z1a4ddfneujnlxbirk9ftknddg5oawlwvey1uty0tldfowt0uzr0qi1wbjfwtnposjvvr2vyvnjhdgv6rmlpry1rsupgn1houupfohzqei15wkezvnfeywxrq0nyowvvcmlytwdhrdey?oc=5",
+      "title": "Mallam Football Academy",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081566+00:00",
+      "block": "reddit_stats",
+      "url": "https://news.google.com/rss/articles/cbmiiwfbvv95cuxpwvpktlayztblr3rkcnfwtkhdrnjfajllake1a0pavkuzvfznmwlqvxdbugw2muxvagvlt0ruofjsq1b2unfya3l6oxbiuulodc02nwhpc1zus0kzzvq4mnu1uuxjv0zua2xtme0wzgz4ylu0rnhsshzgdgiwblptdxdhehvlvje4q0kw?oc=5",
+      "title": "Inter Lagos Football Club",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081569+00:00",
+      "block": "reddit_stats",
+      "url": "https://news.google.com/rss/articles/cbminafbvv95cuxquf9fa1k0aljoyv9tqm9xulznd3vvb2tor3f4tel3lvhxy2ztsmn2x0lkr0kxr3zvsdf2sfjowe1hwtlvvmznqtdyvmzoelf0agltrlzkeu1xmhranw8tuvlsawnqy3p0cjfjcznxbxi5tm9kwndrwkszd2nkwezvdxzrb1vlcuzhehbwz3btsgjnoevuwwhwvfzlqy0?oc=5",
+      "title": "League Cup Predictions: Opta Supercomputer Projections Ahead of 2026-27 Quarter-Finals",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081571+00:00",
+      "block": "reddit_stats",
+      "url": "https://news.google.com/rss/articles/cbmiiafbvv95cuxnnlledtyzay1xckfju1dmnu1tcujpoxfwvmvfbjzlcxrwvtdxafvatutln0zvx0vlq29tmxbscwtfbutotlzax0rjswxbt3z6tjrxuxfebfd6nhzmexvlrghfnnviz1ita0rlaehluflnwgxomk1lbkrjvxqttu5tnknwvtdiyu92?oc=5",
+      "title": "Premier League winner odds 2026/27: Arsenal six points clear and 2/9 to retain the title",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081573+00:00",
+      "block": "spotlight_news",
+      "url": "https://news.google.com/rss/articles/cbmi7gfbvv95cuxndknfbxpabliwug10qlnuuedlc2hznwhtdnc0cum1tk1rnzfjwldvvjjxdwtux3heq3g5x092d0vfufk3lutucfjhse5lvlhramzewep6unblue9swkrrlux5eeixa1vgvmz4mg56ou5omdmxx0hiykjqwwjnrmnca3u5zxk4vjnkd1jnamhgu0wzrmpdnmvfsmtocuc1vno1ake3yum4rs15denkedd4ehppx3v6wm1ua2o3nflxuxfyrnppmusteenxrli4x1dlrdh2ajnldfrnofezc0tnq0ewemy2lwlccvrut1h30gh8aufvx3lxtfbpukwzzmxldhczyndyu3z3svnmnxizunrydwtwetdymwhkrhlllu90d0rzq2rkenhhtuz6wwcyseetqjz4stjpc0jpzelzbxjzy0s1bhn4rkjfa0zkm0rrmey5rdn1bjftzuhiaefwnlrjanjuogtpqu5pn3f4v3zuq29jqkv4m25wevfbbu9fenjregf5qmrsqwxprm1ycjdccudlzkvhwthneho3wti2unuxvthjzgz6eta5uehgmgv1we1jvdbfannnm0drawozzy1owvi1be9bzjzwnzhnahk5rnpfr1v0sdcyutlulxdrnxawrfc0aff3aw?oc=5",
+      "title": "Dos cortes no elenco aos títulos: os bastidores da reconstrução da base do Corinthians",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081576+00:00",
+      "block": "spotlight_news",
+      "url": "https://news.google.com/rss/articles/cbmi7afbvv95cuxqchetowm1rzbxovj5bzngtkjdn0fztu13nujuujfackhemu5dbllwskzcexh3a3rpd1roemn1andtruzgwdf2y3dizkpmuk0zehn2uhytovzboukyetjvnfnadwzitmz3shdmrk9vuffxullhcvbqn1lbntuybvvhs09irw5iyljjvnd0tgtxqujodevfz0yxazu3tjldcvrldelgoudswnpynkxyevd0vwfzdhvnrmp3b2vnwffwmwxcyw1mx3bpcxfjd0vvbda0dnixdnhmwvlnnhhlunk2ugdqberyoxbfwhlvcdib-wfbvv95cuxqb0vqvm9gv3bisg03rgtuq2jusxrtnjhimg9qwuhvnu1qtuzylw9pchphohjza3jlaxpiyutznzblvuhyrwfkum44wdrjzvvlbhfycwngq2zirkv3r3o1bvllsuplvuf2n2tvc2nebtbodfznqwvbrwzsmex3twdbc1ewtw9yckzstmzybkh3u3buvjzbanrzm0w4ntfnlvjjalp0t1rhtxa0u2lseeq1y3j3qmy2rtdaethjcdrxenbwoezqzzjdz0k3ehp1bxdbsk96dmhltxlbznjoym9dmnzbyk9qcup5odz3ag9ab1h3sw16tu1bzfc2zw?oc=5",
+      "title": "Santa Cruz encaminha contratação do goleiro Gabriel Mesquita, do Paysandu",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081578+00:00",
+      "block": "spotlight_news",
+      "url": "https://news.google.com/rss/articles/cbmi_afbvv95cuxqcnhacfgydjcxawjss0h4zzbgrnpqneo5ejfym3jeatl3djnayvzfvm9lrkl1z1hrq0l3ow5qyxdzrmqwz2n2deeywehcwhz2cunps24wx0fuak5jqldwqkh3rud2ofo0nlbhzhlin2nuwlloa21oqme4uwnetnfqmmtqyxfkdtzxx2y1ouzhs1flwjrwalpemxnjynjjzezqmzzuzdd1wnlmm0r5m1nvd3zpwg1jnjy2dnbsbfzaemvrzzn0nuhzv2zvtvrpou5ucw9fcjvau3uzdgjnofdex2hkn0npwvrzzwtlzmwzyxi2owuzmuvmeujwafdsayscqvvfexfmtktpy3rvdhbuoxlmvjrsekfjodrlqud1ddkxbkd3sxmwztrhsufhogdqugprm3jltkw0x0xntghvundedef6vlndntfqykvlywfmvmhxqjc0shruvdb0z25nthrmrmnkvhfxdlvkrzrswkpurnfiwvllyljksgt6tdlfwunlrk1gcfdpzevkvjnmc21jwtzddgxas2lim3zoetnicdr0x0n3vfixcl9znxjvddfwbml2mhhqzjjwbdjinnq2r1vobeszs3dexznjdtu1vjvxa2ltoenuuug0qlbsumxjrgi2rljiq1fgmnjma0r4met3ytrzt2n5cvbwofruszvmegt3ajhz?oc=5",
+      "title": "Flamengo anuncia que fará filme de ficção, dirigido por José Padilha, sobre história do mascote urubu",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081580+00:00",
+      "block": "spotlight_news",
+      "url": "https://news.google.com/rss/articles/cbmi9afbvv95cuxpogtxskg5dgo2cenuujdkewr4a1vjmerbru9twxfjbjzhd0r1azvkywhvufm1bwzfa1vhs1hos1zcv0wwdk9tcdbimfk5nfhyquiwruziawe2suplq3i2rtvwbfnjvdritjfudldqn0lzx1hiyzhidwntzxetafzdstzkwlf1sxbtbxlzchrxn1pad3zsrmtcmgjhwfy1bjlrchnywl8zq0znbthcadrtsxvfmel3wfzxbflfy0xzx0rfympycg1cq2flzvg5odeyqm1ltuvmzjznauhavkfbbfjrcxvumlkznwj4vhfuzey0amla0ggdakfvx3lxte5bsgkxbzhfovpwytvqef82ss0zwtzisxbmnm5qbnlhvedddkiwmhnmwew4b0lknhhnnwk1x0lsck8wn0j6elo0ngzum1hkv0zymxz3v2gtzgjxytlltwtoehdmvgrbufnlm3pbvv92stvrrlzluljlehmzajvlrjhrte5ltkdszxbprwphntzim2txv0xpzkh1zgdqr1fix1q2rvzuzfz5d0lfzdderfrqrke0m2r1yvzxznvkmtdvyxbhb1zlcnetaxzxrnrpznz5wtjdnhbfemjjqtbgugtnunbqujr1rglhv1laudjlvk5ywlhbawv3owhselq1cujkcnm?oc=5",
+      "title": "Eduardo Conceição, do Palmeiras, sofre lesão na seleção brasileira sub-17 e passa por cirurgia",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081582+00:00",
+      "block": "spotlight_news",
+      "url": "https://news.google.com/rss/articles/cbmi8wfbvv95cuxqunhlundlry1yzwx5qwdeamkxa09wodfjdfrty1juadjqyjnidgnsrlbrwuznevj6tln0vtrjt3zewfzoctyxwvozwhvtcmt3ngr1my1tzfnqcfdrmvhsznvottzpre02eefqavr3ndnptvk1tzvjvjgxzzfrlvzhdvbhngjudkd4szncegpxztrhofraamrrskrunezna2njznoyblfzrmg3zejdbuxyuvpsexjnvxplmknrs1hibdr1bdvfzm9vt1hcyzzvekr0ef9wstvdykhief92me5im2flrupqehqxy3vjsepouut0ykhsayicqvvfexfmtm9rs05xqkjyagpvy2fgbextnknlm29kchbsczdqumvpqzltsxhxqlb3cglcslh3ykfly1nfqtbmbxpwvdnwluq5d2x2out0ejbudfj0n1vpefhob0hulwzlwxpjdhrybzy1zucwdelobu0wwfiwm2hmvkrnn1mzeux0ddytnjjuq3phal9wm1bqze1vvgdjb0p3sfazmezyz0h4lufat19yy2xhcznpag5tsgzey2daavrnnjzmugw5x1pbrjbyczjkvkkxz2loqurjc0frrfhtzdmtni1qv1gyvudhthhxme5ybejvru1ublluadi1eel6cy1ynvlqmxvr?oc=5",
+      "title": "Campeões juntos na base do Flamengo, Thiago Ennes ganha aval de Zé Ricardo no Santa Cruz",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081585+00:00",
+      "block": "spotlight_news",
+      "url": "https://news.google.com/rss/articles/cbmihajbvv95cuxqzwyxntlfwluxwjnvq29frndqsgfvskrmd2trwtzfmu5zrtbin1ywqtrqque3ufriefnkmflhcffwvdbprmxjwkjumvnqnwnvsk40sjvpbnfrukltv0d4vuhyzeh3a3gwsmljtxvmcnnjohbpm0zznhi4vmfnvg1mz1rbc0lgaujhn2qzr0zdqwdpmgvfmkxmbeszmdctdvnpwuxavmnpby1ntddpunjlve1du3fylxjhrm90zdbuuepiqkp4ntz2r1nsvwfrumvpz2m3cwq4xzzuv1nxajngwhrcbkzzslznsmprz3pnlvpwyu1oqwhjatzhdgttzmjrtlvud9ibkwjbvv95cuxos0tkq1fny2xxbni1zhlwbzfqytvncwp3r1rjmxzmnc1xwvfelulycmrfc3hqdxqyq2nhn0zibhhhlulwovroa0m1tjftt0pyszfgykteteziu29crc1vy0naal9xzlbvx0q1vk02cjzox0m5tlpwu2fnnxrtoffxce5av1m4s0i0sjl5nzrfbkvitm5kd2tkcwk3btlsblvwmgdlqmrhcui2sxntr1d0ahzralrmbkdvz2x3d09vdfc3cel6vlnfne9lludvq0hom3npcjvvoc1ialn5eexpofluvfladtbkexhkx1bzmtnqmms5vuvkuk9lnfaxvww4ev9pm2jfx2risuwyvvrssmxzuq?oc=5",
+      "title": "Ex-jogador da Inglaterra e do Manchester United é detido acusado de agredir policial",
+      "fingerprint": ""
+    },
+    {
+      "date": "2026-12-18T15:11:48.081589+00:00",
+      "block": "coincidences",
+      "url": "",
+      "title": "Nos 5 jogos em que o Arsenal NÃO venceu na Premier League (recorte de 15 jogos com súmula), **Myles Lewis-Skelly** não f",
+      "fingerprint": "no win no start arsenal premier league myles lewis skelly"
+    },
+    {
+      "date": "2026-12-18T15:11:48.081610+00:00",
+      "block": "coincidences",
+      "url": "",
+      "title": "Em TODOS os 6 jogos em que **Cristian Romero** foi titular pelo Atlético Madrid na La Liga, o time NÃO perdeu (5V, 1E, 0",
+      "fingerprint": "unbeaten starter atletico madrid la liga cristian romero"
+    },
+    {
+      "date": "2026-12-18T15:11:48.081626+00:00",
+      "block": "coincidences",
+      "url": "",
+      "title": "Em TODOS os 8 jogos em que **Antoine Semenyo** foi titular pelo Manchester City na Premier League, o time NÃO perdeu (6V",
+      "fingerprint": "unbeaten starter manchester city premier league antoine semenyo"
+    },
+    {
+      "date": "2026-12-18T15:11:48.081639+00:00",
+      "block": "hot_numbers",
+      "url": "",
+      "title": "**Erling Haaland (Manchester City)** marcou gol nos últimos **4 jogos seguidos** na Premier League (último: 12/12: Manch",
+      "fingerprint": "player streak manchester city erling haaland 4"
+    },
+    {
+      "date": "2026-12-18T15:11:48.081649+00:00",
+      "block": "hot_numbers",
+      "url": "",
+      "title": "**Raphinha (Barcelona)** marcou gol nos últimos **4 jogos seguidos** na La Liga (último: 12/12: Málaga 0x6 Barcelona (Fo",
+      "fingerprint": "player streak barcelona raphinha 4"
+    },
+    {
+      "date": "2026-12-18T15:11:48.081659+00:00",
+      "block": "hot_numbers",
+      "url": "",
+      "title": "**Barcelona** soma **7 vitórias seguidas** na La Liga (último: 12/12: Málaga 0x6 Barcelona (Fora) — https://www.espn.com",
+      "fingerprint": "streak win barcelona la liga 7"
+    },
+    {
+      "date": "2026-12-18T15:11:48.081667+00:00",
       "block": "hot_numbers",
       "url": "",
       "title": "**Arsenal** está **invicto há 10 jogos** na Premier League (6V, 4E — último: 13/12: Arsenal 4x1 AFC Bournemouth (Casa) —",
